@@ -429,7 +429,7 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 <main id="top">
 <!-- HERO CINE -->
 <section class="cine" id="hero">
-  <video class="cine__v" id="cineV" muted loop playsinline autoplay preload="auto" poster="img/dron-poster.jpg?v=3" data-src="video/hero.mp4?v=3" data-src-s="video/hero-s.mp4?v=3"></video>
+  <video class="cine__v" id="cineV" muted loop playsinline autoplay preload="auto" poster="img/dron-poster.jpg?v=3" data-src="video/hero.mp4?v=3" data-src-s="video/hero-v.mp4?v=1" data-poster-s="img/hero-v.jpg?v=1"></video>
   <div class="cine__sh"></div>
   <div class="wrap cine__in">
     <div class="chip chip--d cine__a"><b><span class="e">Ate irekiak</span><span class="c">Puertas abiertas</span></b><span class="e" data-od-eu>Urtarrilak 23, larunbata</span><span class="c" data-od-es>Sábado, 23 de enero</span></div>
@@ -747,7 +747,7 @@ setLang(saved==='es'?'es':'eu');
 <script>
 (()=>{
   const v=document.getElementById('cineV');
-  if(v){v.src=innerWidth<760?v.dataset.srcS:v.dataset.src;v.play().catch(()=>{});
+  if(v){if(innerWidth<760)v.poster=v.dataset.posterS;v.src=innerWidth<760?v.dataset.srcS:v.dataset.src;v.play().catch(()=>{});
     new IntersectionObserver(e=>{e[0].isIntersecting?v.play().catch(()=>{}):v.pause()}).observe(v)}
   const fv=document.getElementById('filmV'),fp=document.getElementById('filmP');
   if(fv&&fp)fp.onclick=()=>{if(!fv.src)fv.src=innerWidth<760?fv.dataset.srcS:fv.dataset.src;fv.controls=true;fv.parentElement.classList.add('on');if(v)v.pause();fv.play().catch(()=>{})};
