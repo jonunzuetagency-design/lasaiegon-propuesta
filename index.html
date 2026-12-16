@@ -409,9 +409,19 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 .learn{padding:60px 0}.learn .lead{display:none}
 .learn__g{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:82%;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:26px;margin-right:calc(var(--g)*-1);padding-right:var(--g);padding-bottom:6px}
 .learn__g>*{grid-column:auto!important;scroll-snap-align:start}.learn__g::-webkit-scrollbar{display:none}
-.faq{padding:60px 0}.cine__l{display:none}.film__v{aspect-ratio:9/16;max-height:78vh;margin:0 auto}.nat__big{display:none}.price .bar{display:none}.price{padding:24px}.ft__g>div:first-child p:not(.ft__wm){display:none}.ft{padding-top:44px}
+.faq{padding:60px 0}.cine__l{display:none}.nat__big{display:none}.price .bar{display:none}.price{padding:24px}.ft__g>div:first-child p:not(.ft__wm){display:none}.ft{padding-top:44px}
 .book{padding:64px 0}
 }
+
+.car__nav{display:none;justify-content:flex-end;gap:10px;margin-top:16px}
+.car__b{width:48px;height:48px;border-radius:50%;background:var(--navy);color:#fff;font-size:28px;line-height:1;display:grid;place-items:center;box-shadow:0 10px 24px -10px rgba(20,28,58,.6);transition:opacity .3s,transform .3s var(--ease)}
+.car__b:active{transform:scale(.92)}
+.car__b:disabled{opacity:.25}
+@media(max-width:980px){.car__nav--tl{display:flex}
+.tl:before{display:none}
+.tl__i:before{content:"";position:absolute;left:0;right:-18px;top:27px;height:2px;background:repeating-linear-gradient(90deg,var(--gold) 0 8px,transparent 8px 16px)}
+.tl__i:last-child:before{right:50%}}
+@media(max-width:760px){.car__nav--learn{display:flex}.learn__g .card.stat{display:none}}
 </style>
 </head>
 <body>
@@ -481,22 +491,28 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
     <h2 data-r><span class="e">Minutu eta erdi <em>ikastetxe osoa zeharkatzeko.</em></span><span class="c">Minuto y medio <em>para recorrer todo el colegio.</em></span></h2></div>
   </div>
   <div class="film__v" data-r>
-    <video id="filmV" preload="none" muted playsinline poster="img/herria.webp" data-src="video/dron.mp4?v=2" data-src-s="video/film-v.mp4?v=1" data-poster-s="img/film-v.jpg?v=1"></video>
+    <video id="filmV" preload="none" muted playsinline poster="img/herria.webp" data-src="video/dron.mp4?v=2" data-src-s="video/dron-s.mp4?v=3"></video>
     <button class="film__play" id="filmP" aria-label="Play"><i><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></i><span class="e">Ikusi bideoa</span><span class="c">Ver el vídeo</span></button>
   </div>
   <div class="gal" data-r>
     <button class="gal__i" type="button" data-full="img/campusa.webp" data-i="0"><img src="img/campusa-s.webp" alt="" loading="lazy"></button>
     <button class="gal__i" type="button" data-full="img/eraikina2.webp" data-i="1"><img src="img/eraikina2-s.webp" alt="" loading="lazy"></button>
-    <button class="gal__i" type="button" data-full="img/airetik-93.webp" data-i="2"><img src="img/airetik-93-s.webp" alt="" loading="lazy"><span class="gal__more">+9</span></button>
-    <button class="gal__i" type="button" data-full="img/airetik-97.webp" data-i="3" hidden><img src="img/airetik-97-s.webp" alt="" loading="lazy"></button>
-    <button class="gal__i" type="button" data-full="img/airetik-12.webp" data-i="4" hidden><img src="img/airetik-12-s.webp" alt="" loading="lazy"></button>
-    <button class="gal__i" type="button" data-full="img/airetik-2.webp" data-i="5" hidden><img src="img/airetik-2-s.webp" alt="" loading="lazy"></button>
-    <button class="gal__i" type="button" data-full="img/airetik-26.webp" data-i="6" hidden><img src="img/airetik-26-s.webp" alt="" loading="lazy"></button>
-    <button class="gal__i" type="button" data-full="img/airetik-84.webp" data-i="7" hidden><img src="img/airetik-84-s.webp" alt="" loading="lazy"></button>
-    <button class="gal__i" type="button" data-full="img/airetik-78.webp" data-i="8" hidden><img src="img/airetik-78-s.webp" alt="" loading="lazy"></button>
-    <button class="gal__i" type="button" data-full="img/airetik-88.webp" data-i="9" hidden><img src="img/airetik-88-s.webp" alt="" loading="lazy"></button>
-    <button class="gal__i" type="button" data-full="img/airetik-102.webp" data-i="10" hidden><img src="img/airetik-102-s.webp" alt="" loading="lazy"></button>
-    <button class="gal__i" type="button" data-full="img/urmaela.webp" data-i="11" hidden><img src="img/urmaela-s.webp" alt="" loading="lazy"></button>
+    <button class="gal__i" type="button" data-full="img/airetik-93.webp" data-i="2"><img src="img/airetik-93-s.webp" alt="" loading="lazy"><span class="gal__more">+15</span></button>
+    <button class="gal__i" type="button" data-full="img/bertikal-1.webp" data-i="3" hidden><img src="img/bertikal-1-s.webp" alt="" loading="lazy"></button>
+    <button class="gal__i" type="button" data-full="img/airetik-97.webp" data-i="4" hidden><img src="img/airetik-97-s.webp" alt="" loading="lazy"></button>
+    <button class="gal__i" type="button" data-full="img/bertikal-3.webp" data-i="5" hidden><img src="img/bertikal-3-s.webp" alt="" loading="lazy"></button>
+    <button class="gal__i" type="button" data-full="img/airetik-12.webp" data-i="6" hidden><img src="img/airetik-12-s.webp" alt="" loading="lazy"></button>
+    <button class="gal__i" type="button" data-full="img/bertikal-4.webp" data-i="7" hidden><img src="img/bertikal-4-s.webp" alt="" loading="lazy"></button>
+    <button class="gal__i" type="button" data-full="img/airetik-2.webp" data-i="8" hidden><img src="img/airetik-2-s.webp" alt="" loading="lazy"></button>
+    <button class="gal__i" type="button" data-full="img/bertikal-5.webp" data-i="9" hidden><img src="img/bertikal-5-s.webp" alt="" loading="lazy"></button>
+    <button class="gal__i" type="button" data-full="img/airetik-26.webp" data-i="10" hidden><img src="img/airetik-26-s.webp" alt="" loading="lazy"></button>
+    <button class="gal__i" type="button" data-full="img/bertikal-6.webp" data-i="11" hidden><img src="img/bertikal-6-s.webp" alt="" loading="lazy"></button>
+    <button class="gal__i" type="button" data-full="img/airetik-84.webp" data-i="12" hidden><img src="img/airetik-84-s.webp" alt="" loading="lazy"></button>
+    <button class="gal__i" type="button" data-full="img/bertikal-7.webp" data-i="13" hidden><img src="img/bertikal-7-s.webp" alt="" loading="lazy"></button>
+    <button class="gal__i" type="button" data-full="img/airetik-78.webp" data-i="14" hidden><img src="img/airetik-78-s.webp" alt="" loading="lazy"></button>
+    <button class="gal__i" type="button" data-full="img/airetik-88.webp" data-i="15" hidden><img src="img/airetik-88-s.webp" alt="" loading="lazy"></button>
+    <button class="gal__i" type="button" data-full="img/airetik-102.webp" data-i="16" hidden><img src="img/airetik-102-s.webp" alt="" loading="lazy"></button>
+    <button class="gal__i" type="button" data-full="img/urmaela.webp" data-i="17" hidden><img src="img/urmaela-s.webp" alt="" loading="lazy"></button>
   </div>
 </div></section>
 
@@ -514,6 +530,7 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
     <div class="tl__i" data-r><span class="tl__t">13:00</span><div class="tl__ph"><img src="img/txikiak-s.webp" alt="" loading="lazy"></div><h3><span class="e">Etxeko bazkaria</span><span class="c">Comida casera</span></h3><p><span class="e">Gure sukaldean egunero prestatua, eta lagunduta jaten dute.</span><span class="c">Preparada cada día en nuestra cocina, y comen acompañados.</span></p></div>
     <div class="tl__i" data-r><span class="tl__t">15:00</span><div class="tl__ph"><img src="img/salto-s.webp" alt="" loading="lazy"></div><h3><span class="e">Jolastu eta mugitu</span><span class="c">Jugar y moverse</span></h3><p><span class="e">Psikomotrizitatea, zelaiak eta aire librea, eguraldia edozein dela.</span><span class="c">Psicomotricidad, campos y aire libre, haga el tiempo que haga.</span></p></div>
   </div>
+  <div class="car__nav car__nav--tl" data-for="tl" aria-hidden="false"><button type="button" class="car__b" data-dir="-1" aria-label="‹">‹</button><button type="button" class="car__b" data-dir="1" aria-label="›">›</button></div>
 </div></section>
 
 <!-- NATURE -->
@@ -581,6 +598,7 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
     <article class="card c4" data-r><div class="card__ph"><img src="img/laborategia-s.webp" alt="Laborategia" loading="lazy"></div><div class="card__b"><h3><span class="e">2 urtetik 16ra</span><span class="c">De los 2 a los 16</span></h3><p><span class="e">Haur Hezkuntza, Lehen Hezkuntza eta DBH, leku berean eta talde berarekin.</span><span class="c">Infantil, Primaria y ESO, en un mismo lugar y con el mismo equipo.</span></p></div></article>
     <article class="card c4" data-r><div class="card__ph"><img src="img/eraikina2-s.webp" alt="Ikastetxea eta zelaia" loading="lazy"></div><div class="card__b"><h3><span class="e">Instalazio handiak</span><span class="c">Grandes instalaciones</span></h3><p><span class="e">Kirol-zelaiak, auditorioa, teknologia-gela eta psikomotrizitate-gela.</span><span class="c">Campos de deporte, auditorio, aula de tecnología y sala de psicomotricidad.</span></p></div></article>
   </div>
+  <div class="car__nav car__nav--learn" data-for="learn__g" aria-hidden="false"><button type="button" class="car__b" data-dir="-1" aria-label="‹">‹</button><button type="button" class="car__b" data-dir="1" aria-label="›">›</button></div>
 </div></section>
 
 <!-- FAQ -->
@@ -737,6 +755,13 @@ lb.addEventListener('click',e=>{if(e.target===lb)gclose()});
 addEventListener('keydown',e=>{if(lb.hidden)return;if(e.key==='Escape')gclose();if(e.key==='ArrowRight')gshow(gx+1);if(e.key==='ArrowLeft')gshow(gx-1)});
 let tx=0;lb.addEventListener('touchstart',e=>tx=e.touches[0].clientX,{passive:true});lb.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)gshow(gx+(d<0?1:-1))});
 if(innerWidth<760)$$('.faq details[open]').forEach(d=>d.open=false);
+
+/* flechas de carruseles */
+$$('.car__nav').forEach(n=>{const box=n.parentElement.querySelector('.'+n.dataset.for);if(!box)return;
+  const [p,nx]=n.querySelectorAll('.car__b');
+  const upd=()=>{p.disabled=box.scrollLeft<8;nx.disabled=box.scrollLeft+box.clientWidth>=box.scrollWidth-8};
+  n.querySelectorAll('.car__b').forEach(b=>b.onclick=()=>{const it=[...box.children].find(c=>c.offsetParent!==null);const w=it?it.getBoundingClientRect().width+16:box.clientWidth*.8;box.scrollBy({left:+b.dataset.dir*w,behavior:'smooth'})});
+  box.addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd()});
 let saved='eu';try{saved=localStorage.getItem('lang')||'eu'}catch(e){}
 setLang(saved==='es'?'es':'eu');
 })();
@@ -749,7 +774,7 @@ setLang(saved==='es'?'es':'eu');
   const v=document.getElementById('cineV');
   if(v){if(innerWidth<760)v.poster=v.dataset.posterS;v.src=innerWidth<760?v.dataset.srcS:v.dataset.src;v.play().catch(()=>{});
     new IntersectionObserver(e=>{e[0].isIntersecting?v.play().catch(()=>{}):v.pause()}).observe(v)}
-  const fv=document.getElementById('filmV'),fp=document.getElementById('filmP');if(fv&&innerWidth<760)fv.poster=fv.dataset.posterS;
+  const fv=document.getElementById('filmV'),fp=document.getElementById('filmP');
   if(fv&&fp)fp.onclick=()=>{if(!fv.src)fv.src=innerWidth<760?fv.dataset.srcS:fv.dataset.src;fv.controls=true;fv.parentElement.classList.add('on');if(v)v.pause();fv.play().catch(()=>{})};
   requestAnimationFrame(()=>setTimeout(()=>document.documentElement.classList.add('ready'),80));
   const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
