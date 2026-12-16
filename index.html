@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Lasai egon, La Sallen dago · Ate irekiak 2027 · La Salle Zarautz</title>
+<title>Lasai egon, etxean dago · Ate irekiak 2027 · Zarautz</title>
 <meta name="description" content="Haur Hezkuntza Zarautzen: natura ikastetxe barruan, etxeko sukaldea eta haur bakoitza izenez ezagutzen duen taldea. Erreserbatu zure bisita.">
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="image" href="video/dron-poster.webp">
+<link rel="preload" as="image" href="img/dron-poster.jpg?v=3">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,500&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{--navy:#1B2B64;--navy2:#24387D;--ink:#141C3A;--gold:#E9B120;--gold2:#F6D27A;--cream:#FBF6EC;--sand:#F2EADB;--green:#2F5D46;--green2:#3E7A5B;--mute:#5D6480;--line:rgba(27,43,100,.12);--r:22px;--serif:'Fraunces',Georgia,serif;--sans:'Figtree',system-ui,sans-serif;--g:clamp(16px,4vw,56px);--ease:cubic-bezier(.16,1,.3,1)}
@@ -318,16 +318,94 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 @media(prefers-reduced-motion:reduce){.xp{height:auto}.xp__s{position:relative;height:70vh}.xp__m{clip-path:none}.cine__a,.cine__t .ln>*{opacity:1;transform:none}}
 .strip{display:none}
 
+
+.film{padding:120px 0 40px}
+.film__h{margin-bottom:34px}
+.film__v{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:16/9;background:#0d1330;box-shadow:0 40px 80px -40px rgba(20,28,58,.55)}
+.film__v video{width:100%;height:100%;object-fit:cover;display:block}
+.film__play{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;color:#fff;font-weight:600;font-size:16px;background:linear-gradient(180deg,rgba(13,19,48,.05),rgba(13,19,48,.45));transition:opacity .4s}
+.film__play i{width:88px;height:88px;border-radius:50%;background:var(--gold);color:var(--ink);display:grid;place-items:center;box-shadow:0 0 0 14px rgba(255,255,255,.18);transition:transform .4s var(--ease)}
+.film__play:hover i{transform:scale(1.08)}
+.film__v.on .film__play{opacity:0;pointer-events:none}
+.film__g{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:14px}
+.film__g figure{margin:0;border-radius:20px;overflow:hidden;aspect-ratio:4/3}
+.film__g img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.film__g figure:hover img{transform:scale(1.05)}
+.kit__ph{display:grid;grid-template-columns:1.3fr 1fr;gap:12px;margin-top:28px}
+.kit__ph img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:18px}
+.vis{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:26px 0}
+.vis>div{background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:18px;display:grid;gap:4px}
+.vis b{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold2)}
+.vis>div>span{font-family:var(--serif);font-size:26px;color:var(--navy);line-height:1.1}
+.vis small{font-size:14px;color:var(--mute)}
+.vis a{color:var(--navy);font-weight:700}
+.stg{border:0;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.stg legend{font-size:13px;font-weight:700;color:var(--navy);margin-bottom:8px;padding:0}
+.stg label{display:flex!important;align-items:center;gap:10px;border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;cursor:pointer;font-weight:600!important;font-size:14.5px!important}
+.stg label:has(input:checked){border-color:var(--navy);background:#F3F5FB}
+.stg input{width:18px;height:18px;accent-color:var(--navy)}
+.f textarea{font:inherit;font-size:16px;padding:14px;border-radius:12px;border:1.5px solid var(--line);background:#fff;color:var(--ink);width:100%;resize:vertical}
+.f textarea:focus{outline:none;border-color:var(--navy)}
+.f .w{grid-column:1/-1}
+@media(max-width:900px){.film{padding:80px 0 20px}.film__v{border-radius:18px}.film__play i{width:68px;height:68px}.film__g{gap:8px}.film__g figure{border-radius:12px}}
+@media(max-width:520px){.vis{grid-template-columns:1fr}}
+.f label.ok{display:flex}
+.ft__wm{font-family:var(--serif);font-style:italic;font-size:26px;color:#fff;display:flex;align-items:center;gap:8px;margin-bottom:12px}
+
+.mani__cta{grid-column:2;justify-self:start;margin-top:8px}
+@media(max-width:900px){.mani__cta{grid-column:1}}
+.req{position:fixed;inset:0;margin:auto;height:fit-content;border:0;padding:0;border-radius:26px;width:min(520px,calc(100vw - 24px));max-height:calc(100vh - 24px);background:var(--cream,#FBF7EF);color:var(--ink);box-shadow:0 40px 90px -30px rgba(0,0,0,.6)}
+.req::backdrop{background:rgba(13,19,48,.6);backdrop-filter:blur(6px)}
+.req[open]{animation:fade .45s var(--ease)}
+.req__in,.req__ok{padding:38px 34px 30px}
+.req h3{font-family:var(--serif);font-size:34px;line-height:1.05;color:var(--navy);margin:10px 0 22px;font-weight:400}
+.req h3 em{color:var(--navy2)}
+.req__x{position:absolute;right:16px;top:12px;font-size:30px;line-height:1;color:var(--navy);width:40px;height:40px;border-radius:50%}
+.req__x:hover{background:rgba(20,28,58,.07)}
+.req .btn{justify-content:center;margin-top:6px}
+.req .btn:disabled{opacity:.4;cursor:default;transform:none}
+.req__ft{font-size:13px;color:var(--mute);margin-top:18px;text-align:center}
+.req__ft a{color:var(--navy);font-weight:700}
+.req__ok{text-align:center}
+.req__ok .ic{width:72px;height:72px;border-radius:50%;background:var(--gold);display:grid;place-items:center;margin:10px auto 0;animation:pop .5s var(--ease)}
+@media(max-width:520px){.req__in,.req__ok{padding:30px 20px 24px}.req h3{font-size:28px}.req .stg{grid-template-columns:1fr}}
+.xp{height:auto}.xp__s{position:relative;height:88vh;min-height:520px}.xp__m{clip-path:none}.xp__m img{transform:none!important}
+@media(max-width:760px){.xp__s{height:70vh;min-height:0}}
+.reqc__b{width:100%;justify-content:center;font-size:18px;padding:22px 34px;box-shadow:0 20px 40px -16px rgba(233,177,32,.55)}
+
+.bkc{background:var(--cream);border-radius:28px;padding:36px;box-shadow:0 40px 80px -40px rgba(0,0,0,.5)}
+.bkc h3{font-family:var(--serif);font-weight:400;font-size:30px;color:var(--navy);margin:0 0 20px}
+.bkc .opt{cursor:default}.bkc .opt:hover{transform:none}
+.bkc .reqc__b{margin-top:18px}
+.f select{appearance:auto}
+@media(max-width:900px){.bkc{padding:24px 18px}}
+
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:14px}
+.gal__i{position:relative;border-radius:18px;overflow:hidden;padding:0;cursor:zoom-in;background:#dfe3ee}
+.gal__i{aspect-ratio:4/3;border-radius:20px}
+.gal__i img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease)}
+.gal__i:hover img{transform:scale(1.06)}
+.gal__more{position:absolute;right:12px;bottom:12px;background:rgba(20,28,58,.6);backdrop-filter:blur(6px);color:#fff;font-size:14px;font-weight:700;padding:7px 13px;border-radius:99px}
+.lb{position:fixed;inset:0;z-index:100;background:rgba(8,12,30,.94);display:flex;align-items:center;justify-content:center;animation:fade .3s}
+.lb[hidden]{display:none}
+.lb__img{max-width:92vw;max-height:86vh;border-radius:14px;box-shadow:0 30px 80px rgba(0,0,0,.5);user-select:none}
+.lb button{position:absolute;color:#fff;font-size:44px;line-height:1;width:60px;height:60px;border-radius:50%;background:rgba(255,255,255,.1);display:grid;place-items:center;transition:background .2s}
+.lb button:hover{background:rgba(255,255,255,.22)}
+.lb__x{top:18px;right:18px;font-size:34px!important}
+.lb__p{left:18px;top:50%;transform:translateY(-50%)}
+.lb__n{right:18px;top:50%;transform:translateY(-50%)}
+.lb__c{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);color:rgba(255,255,255,.75);font-size:14px;letter-spacing:.1em}
+@media(max-width:760px){.gal{gap:8px}.gal__i{border-radius:12px}.lb button{width:46px;height:46px;font-size:34px}.lb__p{left:8px}.lb__n{right:8px}}
 </style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="st" viewBox="0 0 100 100"><path d="M50 4l11.5 33.6H97L68.5 58.8 79 94 50 72.6 21 94l10.5-35.2L3 37.6h35.5z" fill="none" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/></symbol><symbol id="ar" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol></defs></svg>
 
 <header class="nav" id="nav"><div class="wrap nav__in">
-  <a class="nav__logo" href="#top" aria-label="Lasai egon · La Salle Zarautz"><span class="wm"><svg><use href="#st"/></svg>Lasai egon</span><img class="ls ls--w" src="img/logo-ls-w.png" alt="La Salle Zarautz" width="71" height="32"><img class="ls ls--c" src="img/logo-ls.png" alt="" width="71" height="32"></a>
+  <a class="nav__logo" href="#top" aria-label="Lasai egon"><span class="wm"><svg><use href="#st"/></svg>Lasai egon</span></a>
   <div class="nav__r">
     <div class="lang" role="group" aria-label="Hizkuntza / Idioma"><button data-lang="eu" aria-pressed="true">EUS</button><button data-lang="es" aria-pressed="false">CAS</button></div>
-    <a class="btn btn--gold" href="#bisita"><span class="e">Bisita erreserbatu</span><span class="c">Reservar visita</span></a>
+    <a class="btn btn--gold" href="#info"><span class="e">Bisita erreserbatu</span><span class="c">Reservar visita</span></a>
   </div>
 </div></header>
 
@@ -335,26 +413,25 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 <main id="top">
 <!-- HERO CINE -->
 <section class="cine" id="hero">
-  <video class="cine__v" id="cineV" muted loop playsinline autoplay preload="auto" poster="video/dron-poster.webp" data-src="video/dron-ejemplo.mp4" data-src-s="video/dron-ejemplo-s.mp4"></video>
+  <video class="cine__v" id="cineV" muted loop playsinline autoplay preload="auto" poster="img/dron-poster.jpg?v=3" data-src="video/hero.mp4?v=3" data-src-s="video/hero-s.mp4?v=3"></video>
   <div class="cine__sh"></div>
   <div class="wrap cine__in">
     <div class="chip chip--d cine__a"><b><span class="e">Ate irekiak</span><span class="c">Puertas abiertas</span></b><span class="e" data-od-eu>Urtarrilak 23, larunbata</span><span class="c" data-od-es>Sábado, 23 de enero</span></div>
-    <h1 class="cine__t"><span class="ln"><span>Lasai egon,</span></span><span class="ln"><em>La Sallen dago.</em></span></h1>
-    <p class="cine__l cine__a"><span class="e">Haur Hezkuntza Zarautzen, 20.852 m²-ko campus natural batean. Haur bakoitza izenez ezagutzen duen ikastetxea.</span><span class="c">Educación Infantil en Zarautz, en un campus natural de 20.852 m². Un colegio que conoce a cada niño por su nombre.</span></p>
+    <h1 class="cine__t"><span class="ln"><span>Lasai egon,</span></span><span class="ln"><em>etxean dago.</em></span></h1>
+    <p class="cine__l cine__a"><span class="e">Haur Hezkuntza Zarautzen, 20.852 m²-ko kanpus natural batean. Haur bakoitza izenez ezagutzen duen ikastetxea.</span><span class="c">Educación Infantil en Zarautz, en un campus natural de 20.852 m². Un colegio que conoce a cada niño por su nombre.</span></p>
     <div class="hero__cta cine__a">
-      <a class="btn btn--gold" href="#bisita"><span class="e">Erreserbatu zure bisita</span><span class="c">Reserva tu visita</span><svg><use href="#ar"/></svg></a>
+      <a class="btn btn--gold" href="#info"><span class="e">Erreserbatu zure bisita</span><span class="c">Reserva tu visita</span><svg><use href="#ar"/></svg></a>
       <a class="btn btn--glass" href="#lasai"><span class="e">Ezagutu gaitzazu</span><span class="c">Conócenos</span></a>
     </div>
   </div>
   <div class="cine__bar">
     <div class="wrap cine__bar-in">
-      <div><b data-count="20852" data-fmt="dot">20.852</b><span>m² <span class="e">campus naturala</span><span class="c">de campus natural</span></span></div>
+      <div><b data-count="20852" data-fmt="dot">20.852</b><span>m² <span class="e">kanpus naturala</span><span class="c">de campus natural</span></span></div>
       <div><b data-count="100" data-suf="+">100+</b><span class="e">urte Zarautzen</span><span class="c">años en Zarautz</span></div>
       <div><b>2–16</b><span class="e">urte, leku berean</span><span class="c">años, en un mismo lugar</span></div>
       <div><b>7:30</b><span class="e">goizeko zaintza</span><span class="c">acogida matinal</span></div>
     </div>
   </div>
-  <div class="demo-tag"><i></i>Vídeo de ejemplo · se sustituirá por el vídeo de dron del campus de La Salle Zarautz</div>
 </section>
 
 <!-- MANIFIESTO LASAI -->
@@ -365,20 +442,47 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
     <figure class="fl fl2" data-sp="10"><img src="img/basoa-s.webp" alt="" loading="lazy"></figure>
     <figure class="fl fl3" data-sp="-22"><img src="img/margoa-s.webp" alt="" loading="lazy"></figure>
     <figure class="fl fl4" data-sp="16"><img src="img/salto-s.webp" alt="" loading="lazy"></figure>
-    <figure class="fl fl5" data-sp="-8"><img src="img/dantza-s.webp" alt="" loading="lazy"></figure>
+    <figure class="fl fl5" data-sp="-8"><img src="img/dantza-s.webp?v=2" alt="" loading="lazy"></figure>
   </div>
   <div class="wrap mani__in">
     <p class="k"><svg><use href="#st"/></svg><span class="e">Zergatik lasai</span><span class="c">Por qué tranquilo</span></p>
     <div class="mani__lines">
-      <p><b>Lasai,</b> <span class="e">izenez ezagutzen dute.</span><span class="c">le conocen por su nombre.</span></p>
+      <p><b>Lasai,</b> <span class="e">etxean dago.</span><span class="c">está en casa.</span></p>
+      <p><b>Lasai,</b> <span class="e">beti norbaitekin dago.</span><span class="c">siempre está acompañado.</span></p>
       <p><b>Lasai,</b> <span class="e">etxean bezala jaten du.</span><span class="c">come como en casa.</span></p>
-      <p><b>Lasai,</b> <span class="e">basoan hazten da.</span><span class="c">crece en el bosque.</span></p>
-      <p><b>Lasai,</b> <span class="e">bihar prest egongo da.</span><span class="c">mañana estará preparado.</span></p>
+      <p><b>Lasai,</b> <span class="e">ondo zainduta dago.</span><span class="c">está bien cuidado.</span></p>
+      <p><b>Lasai,</b> <span class="e">zoriontsua da hemen.</span><span class="c">aquí es feliz.</span></p>
     </div>
-    <p class="mani__sig"><span class="e">Izen bat baino gehiago.</span><span class="c">Más que un nombre.</span> <img src="img/logo-ls.png" alt="La Salle Zarautz" width="62" height="28"></p>
+    <p class="mani__sig"><span class="e">Izen bat baino gehiago.</span><span class="c">Más que un nombre.</span> <svg width="22" height="22" style="color:var(--gold);vertical-align:-3px"><use href="#st"/></svg></p>
+    <a class="btn btn--gold mani__cta" href="#info"><span class="e">Bisita erreserbatu</span><span class="c">Reservar visita</span><svg><use href="#ar"/></svg></a>
   </div>
 </section>
 
+<!-- FILM -->
+<section class="film" id="airetik"><div class="wrap">
+  <div class="film__h">
+    <div><p class="k" data-r><svg><use href="#st"/></svg><span class="e">Kanpusa, airetik</span><span class="c">El campus, desde el aire</span></p>
+    <h2 data-r><span class="e">Minutu eta erdi <em>ikastetxe osoa zeharkatzeko.</em></span><span class="c">Minuto y medio <em>para recorrer todo el colegio.</em></span></h2></div>
+  </div>
+  <div class="film__v" data-r>
+    <video id="filmV" preload="none" playsinline poster="img/herria.webp" data-src="video/dron.mp4?v=2" data-src-s="video/dron-s.mp4?v=2"></video>
+    <button class="film__play" id="filmP" aria-label="Play"><i><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></i><span class="e">Ikusi bideoa</span><span class="c">Ver el vídeo</span></button>
+  </div>
+  <div class="gal" data-r>
+    <button class="gal__i" type="button" data-full="img/campusa.webp" data-i="0"><img src="img/campusa-s.webp" alt="" loading="lazy"></button>
+    <button class="gal__i" type="button" data-full="img/eraikina2.webp" data-i="1"><img src="img/eraikina2-s.webp" alt="" loading="lazy"></button>
+    <button class="gal__i" type="button" data-full="img/airetik-93.webp" data-i="2"><img src="img/airetik-93-s.webp" alt="" loading="lazy"><span class="gal__more">+9</span></button>
+    <button class="gal__i" type="button" data-full="img/airetik-97.webp" data-i="3" hidden><img src="img/airetik-97-s.webp" alt="" loading="lazy"></button>
+    <button class="gal__i" type="button" data-full="img/airetik-12.webp" data-i="4" hidden><img src="img/airetik-12-s.webp" alt="" loading="lazy"></button>
+    <button class="gal__i" type="button" data-full="img/airetik-2.webp" data-i="5" hidden><img src="img/airetik-2-s.webp" alt="" loading="lazy"></button>
+    <button class="gal__i" type="button" data-full="img/airetik-26.webp" data-i="6" hidden><img src="img/airetik-26-s.webp" alt="" loading="lazy"></button>
+    <button class="gal__i" type="button" data-full="img/airetik-84.webp" data-i="7" hidden><img src="img/airetik-84-s.webp" alt="" loading="lazy"></button>
+    <button class="gal__i" type="button" data-full="img/airetik-78.webp" data-i="8" hidden><img src="img/airetik-78-s.webp" alt="" loading="lazy"></button>
+    <button class="gal__i" type="button" data-full="img/airetik-88.webp" data-i="9" hidden><img src="img/airetik-88-s.webp" alt="" loading="lazy"></button>
+    <button class="gal__i" type="button" data-full="img/airetik-102.webp" data-i="10" hidden><img src="img/airetik-102-s.webp" alt="" loading="lazy"></button>
+    <button class="gal__i" type="button" data-full="img/urmaela.webp" data-i="11" hidden><img src="img/urmaela-s.webp" alt="" loading="lazy"></button>
+  </div>
+</div></section>
 
 <!-- DAY -->
 <section class="day" id="eguna"><div class="wrap">
@@ -388,8 +492,8 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
     <p class="lead" data-r><span class="e">Espazio bakoitzak badu bere zergatia. Horrela bizi dute egun bat gure txikienek.</span><span class="c">Cada espacio tiene su porqué. Así viven un día nuestros más pequeños.</span></p>
   </div>
   <div class="tl">
-    <div class="tl__i" data-r><span class="tl__t">7:30</span><div class="tl__ph"><img src="img/enborra-s.webp" alt="" loading="lazy"></div><h3><span class="e">Lasai iritsi</span><span class="c">Llegar con calma</span></h3><p><span class="e">Goizeko zaintza 7:30etik 9:00etara, lanera garaiz joan zaitezen.</span><span class="c">Acogida de 7:30 a 9:00, para que llegues a tiempo al trabajo.</span></p></div>
-    <div class="tl__i" data-r><span class="tl__t">9:00</span><div class="tl__ph"><img src="img/argia-s.webp" alt="" loading="lazy"></div><h3><span class="e">Gelan, bere erritmoan</span><span class="c">En el aula, a su ritmo</span></h3><p><span class="e">Talde txikiak eta haur bakoitza ezagutzen duen irakaslea.</span><span class="c">Grupos pequeños y una profesora que conoce a cada niño.</span></p></div>
+    <div class="tl__i" data-r><span class="tl__t">7:30</span><div class="tl__ph"><img src="img/enborra-s.webp?v=2" alt="" loading="lazy"></div><h3><span class="e">Lasai iritsi</span><span class="c">Llegar con calma</span></h3><p><span class="e">Goizeko zaintza 7:30etik 9:00etara, lanera garaiz joan zaitezen.</span><span class="c">Acogida de 7:30 a 9:00, para que llegues a tiempo al trabajo.</span></p></div>
+    <div class="tl__i" data-r><span class="tl__t">9:00</span><div class="tl__ph"><img src="img/haurgela-s.webp" alt="" loading="lazy"></div><h3><span class="e">Gelan, bere erritmoan</span><span class="c">En el aula, a su ritmo</span></h3><p><span class="e">Talde txikiak eta haur bakoitza ezagutzen duen irakaslea.</span><span class="c">Grupos pequeños y una profesora que conoce a cada niño.</span></p></div>
     <div class="tl__i" data-r><span class="tl__t">11:00</span><div class="tl__ph"><img src="img/basoa-s.webp" alt="" loading="lazy"></div><h3><span class="e">Basoan ikasi</span><span class="c">Aprender en el bosque</span></h3><p><span class="e">Baso-eskola eta naturgunea, ikastetxetik irten gabe.</span><span class="c">Escuela bosque y espacio natural, sin salir del colegio.</span></p></div>
     <div class="tl__i" data-r><span class="tl__t">13:00</span><div class="tl__ph"><img src="img/txikiak-s.webp" alt="" loading="lazy"></div><h3><span class="e">Etxeko bazkaria</span><span class="c">Comida casera</span></h3><p><span class="e">Gure sukaldean egunero prestatua, eta lagunduta jaten dute.</span><span class="c">Preparada cada día en nuestra cocina, y comen acompañados.</span></p></div>
     <div class="tl__i" data-r><span class="tl__t">15:00</span><div class="tl__ph"><img src="img/salto-s.webp" alt="" loading="lazy"></div><h3><span class="e">Jolastu eta mugitu</span><span class="c">Jugar y moverse</span></h3><p><span class="e">Psikomotrizitatea, zelaiak eta aire librea, eguraldia edozein dela.</span><span class="c">Psicomotricidad, campos y aire libre, haga el tiempo que haga.</span></p></div>
@@ -399,8 +503,8 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 <!-- NATURE -->
 <section class="nat" id="basoa">
   <div class="xp"><div class="xp__s">
-    <div class="xp__m"><img src="img/naturgunea.webp" srcset="img/naturgunea-s.webp 800w, img/naturgunea.webp 1600w" sizes="100vw" alt="Ikastetxeko naturgunea" loading="lazy">
-      <div class="xp__t"><p class="k"><svg><use href="#st"/></svg><span class="e">Gure campusa</span><span class="c">Nuestro campus</span></p><h2><span class="e">Basoa, <em>ikastetxe barruan.</em></span><span class="c">Un bosque, <em>dentro del colegio.</em></span></h2></div>
+    <div class="xp__m"><img src="img/naturgunea.webp?v=2" srcset="img/naturgunea-s.webp?v=2 1200w, img/naturgunea.webp?v=2 2400w" sizes="100vw" alt="Ikastetxeko naturgunea" loading="lazy">
+      <div class="xp__t"><p class="k"><svg><use href="#st"/></svg><span class="e">Gure kanpusa</span><span class="c">Nuestro campus</span></p><h2><span class="e">Basoa, <em>ikastetxe barruan.</em></span><span class="c">Un bosque, <em>dentro del colegio.</em></span></h2></div>
     </div>
   </div></div>
   <div class="wrap">
@@ -413,8 +517,8 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
       <div class="m1"><img src="img/begira.webp" srcset="img/begira-s.webp 800w, img/begira.webp 1600w" sizes="(max-width:900px) 66vw, 36vw" alt="Haurrak urmaelari begira" loading="lazy"><span class="e">Hegaztiei begira</span><span class="c">Observando aves</span></div>
       <div class="m2"><img src="img/urmaela-s.webp" alt="Urmaela" loading="lazy"><span class="e">Urmaela</span><span class="c">Estanque</span></div>
       <div class="m3"><img src="img/erreka-s.webp" alt="Haurrak errekan"><span class="e">Errekastoa</span><span class="c">Regata</span></div>
-      <div class="m4"><img src="img/enborra-s.webp" alt="" loading="lazy"></div>
-      <div class="m5"><img src="img/zelaia-s.webp" alt="Futbol zelaia" loading="lazy"></div>
+      <div class="m4"><img src="img/enborra-s.webp?v=2" alt="" loading="lazy"></div>
+      <div class="m5"><img src="img/campusa-s.webp" alt="Kanpusa" loading="lazy"></div>
     </div>
   </div>
   <div class="nat__pts">
@@ -455,11 +559,11 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
   <h2 data-r><span class="e">Euskara oinarri, <em>mundura zabalik.</em></span><span class="c">El euskera como base, <em>abiertos al mundo.</em></span></h2>
   <p class="lead" data-r><span class="e">Gaur ikasi, bihar aurrera egin. Zarautzko familiek maila akademiko onenarekin lotzen gaituzte, eta hizkuntzek ateak irekitzen dituzte.</span><span class="c">Aprender hoy para avanzar mañana. Las familias de Zarautz nos asocian al mejor nivel académico, y los idiomas abren puertas.</span></p>
   <div class="learn__g">
-    <article class="card c8" data-r><div class="card__ph"><img src="img/lorient.webp" srcset="img/lorient-s.webp 800w, img/lorient.webp 1600w" sizes="(max-width:900px) 92vw, 60vw" alt="Ikasleak Lorienten" loading="lazy" style="object-position:50% 35%"></div><div class="card__b"><h3><span class="e">Hiru hizkuntza, eta mundua</span><span class="c">Tres idiomas, y el mundo</span></h3><p><span class="e">Euskara egunerokoan, gaztelania eta ingelesa Cambridge-ekin. Gero, La Salle sareari esker, esperientziak atzerrian.</span><span class="c">Euskera en el día a día, castellano e inglés con Cambridge. Después, gracias a la red La Salle, experiencias en el extranjero.</span></p><div class="tags"><span>Cambridge</span><span>Erasmus+</span><span>Baiona</span><span>Lorient</span><span>Newport</span><span class="e">Diploma duala</span><span class="c">Diploma dual</span></div></div></article>
+    <article class="card c8" data-r><div class="card__ph"><img src="img/lorient.webp" srcset="img/lorient-s.webp 800w, img/lorient.webp 1600w" sizes="(max-width:900px) 92vw, 60vw" alt="Ikasleak Lorienten" loading="lazy" style="object-position:50% 35%"></div><div class="card__b"><h3><span class="e">Hiru hizkuntza, eta mundua</span><span class="c">Tres idiomas, y el mundo</span></h3><p><span class="e">Euskara egunerokoan, gaztelania eta ingelesa Cambridge-ekin. Gero, esperientziak atzerrian.</span><span class="c">Euskera en el día a día, castellano e inglés con Cambridge. Después, experiencias en el extranjero.</span></p><div class="tags"><span>Cambridge</span><span>Erasmus+</span><span>Baiona</span><span>Lorient</span><span>Newport</span><span class="e">Diploma duala</span><span class="c">Diploma dual</span></div></div></article>
     <article class="card stat c4" data-r><b>100+</b><p><span class="e">urte Zarautzen haurrak hezten. Belaunaldi bat baino gehiago gure ateetatik pasa da.</span><span class="c">años educando a niños en Zarautz. Más de una generación ha pasado por nuestras puertas.</span></p></article>
-    <article class="card c4" data-r><div class="card__ph"><img src="img/dantza-s.webp" alt="Dantza ikastetxean" loading="lazy"></div><div class="card__b"><h3><span class="e">Euskara bizi</span><span class="c">El euskera, vivido</span></h3><p><span class="e">Jolasetan, ipuinetan, dantzan eta harremanetan.</span><span class="c">En el juego, los cuentos, la danza y las relaciones.</span></p></div></article>
+    <article class="card c4" data-r><div class="card__ph"><img src="img/dantza-s.webp?v=2" alt="Dantza ikastetxean" loading="lazy"></div><div class="card__b"><h3><span class="e">Euskara bizi</span><span class="c">El euskera, vivido</span></h3><p><span class="e">Jolasetan, ipuinetan, dantzan eta harremanetan.</span><span class="c">En el juego, los cuentos, la danza y las relaciones.</span></p></div></article>
     <article class="card c4" data-r><div class="card__ph"><img src="img/laborategia-s.webp" alt="Laborategia" loading="lazy"></div><div class="card__b"><h3><span class="e">2 urtetik 16ra</span><span class="c">De los 2 a los 16</span></h3><p><span class="e">Haur Hezkuntza, Lehen Hezkuntza eta DBH, leku berean eta talde berarekin.</span><span class="c">Infantil, Primaria y ESO, en un mismo lugar y con el mismo equipo.</span></p></div></article>
-    <article class="card c4" data-r><div class="card__ph"><img src="img/eraikina-s.webp" alt="Ikastetxea eta zelaia" loading="lazy"></div><div class="card__b"><h3><span class="e">Instalazio handiak</span><span class="c">Grandes instalaciones</span></h3><p><span class="e">Kirol-zelaiak, auditorioa, teknologia-gela eta psikomotrizitate-gela.</span><span class="c">Campos de deporte, auditorio, aula de tecnología y sala de psicomotricidad.</span></p></div></article>
+    <article class="card c4" data-r><div class="card__ph"><img src="img/eraikina2-s.webp" alt="Ikastetxea eta zelaia" loading="lazy"></div><div class="card__b"><h3><span class="e">Instalazio handiak</span><span class="c">Grandes instalaciones</span></h3><p><span class="e">Kirol-zelaiak, auditorioa, teknologia-gela eta psikomotrizitate-gela.</span><span class="c">Campos de deporte, auditorio, aula de tecnología y sala de psicomotricidad.</span></p></div></article>
   </div>
 </div></section>
 
@@ -472,14 +576,14 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
       <small><span class="e">Hileko kuota, lehen seme-alaba</span><span class="c">Cuota mensual, primer hijo</span></small>
       <b>58,56 €<span><span class="e"> /hilean</span><span class="c"> /mes</span></span></b>
       <p><span class="e">Euskadiko itunpeko ikastetxeen batez bestekoa baino % 27 merkeagoa. Bigarren seme-alabak 27,06 € ordaintzen ditu.</span><span class="c">Un 27 % menos que la media de la concertada vasca. El segundo hijo paga 27,06 €.</span></p>
-      <div class="bar"><div>La Salle<i style="--w:73%"></i></div><div><span class="e">Batez bestekoa</span><span class="c">Media vasca</span><i style="--w:100%"></i></div></div>
+      <div class="bar"><div><span class="e">Gu</span><span class="c">Nosotros</span><i style="--w:73%"></i></div><div><span class="e">Batez bestekoa</span><span class="c">Media vasca</span><i style="--w:100%"></i></div></div>
     </div>
   </div>
   <div data-r>
     <details open><summary><span class="e">Zenbat kostatzen da benetan?</span><span class="c">¿Cuánto cuesta de verdad?</span></summary><p><span class="e">Lehen seme-alabak <b>58,56 € hilean</b> (27,06 € ekarpena + 31,50 € bazkide-kuota familiako), hirugarrenak 13,53 € eta laugarrenak ezer ez. Zerbitzuak aukerakoak dira: jangela 114,50 € hilean, goizeko zaintza 47,85 € eta autobusa 74,50 € Haur Hezkuntzan.</span><span class="c">El primer hijo paga <b>58,56 € al mes</b> (27,06 € de aportación + 31,50 € de cuota de socio por familia), el tercero 13,53 € y el cuarto nada. Los servicios son opcionales: comedor 114,50 € al mes, acogida 47,85 € y autobús 74,50 € en Infantil.</span></p></details>
     <details><summary><span class="e">Urrun dago? Nola iritsiko gara?</span><span class="c">¿Está lejos? ¿Cómo llegamos?</span></summary><p><span class="e">Herria hazi ahala, auzo berriak (Salberdin, Irita…) gertu geratu zaizkigu. Ikastetxeko autobusa, hiri-autobusa eta <b>aparkaleku handi bat</b> ditugu sarreran, erdiguneko ikastetxeetan ez bezala: haurra uzteko, gelditu eta kito.</span><span class="c">Con el crecimiento del pueblo, los barrios nuevos (Salberdin, Irita…) han quedado cerca. Tenemos autobús escolar, autobús urbano y un <b>gran parking</b> en la entrada, a diferencia de los colegios del centro: para dejar al niño, paras y listo.</span></p></details>
     <details><summary><span class="e">Euskaraz ikasten da?</span><span class="c">¿Se estudia en euskera?</span></summary><p><span class="e">Bai. Euskara gure ikastetxearen oinarria da eta gure estatutuetan dago. Horren gainean, gaztelania eta ingelesa (Cambridge) lantzen ditugu, eta frantsesa eta atzerriko esperientziak gero.</span><span class="c">Sí. El euskera es la base del colegio y figura en nuestros estatutos. Sobre esa base trabajamos el castellano y el inglés (Cambridge), y más adelante el francés y las experiencias en el extranjero.</span></p></details>
-    <details><summary><span class="e">Eta DBHren ondoren, batxilergoa?</span><span class="c">¿Y después de la ESO, el Bachillerato?</span></summary><p><span class="e">Gure ikasle guztiek jarraipena dute: Oteitzan, Lizardin edo La Salle Donostian, adibidez. Orientazio-taldeak ikasle bakoitzari laguntzen dio hurrengo urratsa aukeratzen.</span><span class="c">Todos nuestros alumnos encuentran continuidad: en Oteitza, en Lizardi o en La Salle Donostia, por ejemplo. El equipo de orientación acompaña a cada alumno a elegir su siguiente paso.</span></p></details>
+    <details><summary><span class="e">Eta DBHren ondoren, batxilergoa?</span><span class="c">¿Y después de la ESO, el Bachillerato?</span></summary><p><span class="e">Gure ikasle guztiek jarraipena dute: Oteitzan, Lizardin edo Donostian, adibidez. Orientazio-taldeak ikasle bakoitzari laguntzen dio hurrengo urratsa aukeratzen.</span><span class="c">Todos nuestros alumnos encuentran continuidad: en Oteitza, en Lizardi o en Donostia, por ejemplo. El equipo de orientación acompaña a cada alumno a elegir su siguiente paso.</span></p></details>
     <details><summary><span class="e">Nola egiten da egokitzapena 2 urterekin?</span><span class="c">¿Cómo es la adaptación con 2 años?</span></summary><p><span class="e">Lasai eta familiarekin batera. Lehen egunetatik haur bakoitzaren erritmoa errespetatzen dugu, eta familiekin hitz egiten dugu egunero. Ate irekien egunean irakasleak ezagutu eta zure galdera guztiak egin ahal izango dituzu.</span><span class="c">Con calma y junto a la familia. Desde los primeros días respetamos el ritmo de cada niño y hablamos con las familias cada día. En las puertas abiertas podrás conocer a las profesoras y hacerles todas tus preguntas.</span></p></details>
     <details><summary><span class="e">Matrikulazioa noiz da?</span><span class="c">¿Cuándo es la matrícula?</span></summary><p><span class="e">2027-28 ikasturterako matrikulazioa <b>urtarrilaren 25etik otsailaren 5era</b> da. Aurretik etorri gu ezagutzera: ate irekien egunean edo bisita pertsonal batean.</span><span class="c">La matrícula para el curso 2027-28 es <b>del 25 de enero al 5 de febrero</b>. Antes, ven a conocernos: en la jornada de puertas abiertas o en una visita personal.</span></p></details>
   </div>
@@ -490,85 +594,76 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
   <div class="book__side">
     <p class="k" data-r><svg><use href="#st"/></svg><span class="e">Etorri gu ezagutzera</span><span class="c">Ven a conocernos</span></p>
     <h2 data-r><span class="e">Ikusi. Galdetu. <em>Ezagutu.</em></span><span class="c">Mira. Pregunta. <em>Conócenos.</em></span></h2>
-    <p class="lead" data-r><span class="e">Minutu batean erreserbatu zure bisita. Gelak, basoa eta jangela erakutsiko dizkizugu, eta zure haurra ezagutuko duen taldea aurkeztuko dizugu.</span><span class="c">Reserva tu visita en un minuto. Te enseñaremos las aulas, el bosque y el comedor, y te presentaremos al equipo que conocerá a tu hijo o hija.</span></p>
+    <p class="lead" data-r><span class="e">Elkar ezagutzeko bi modu: ate irekien jardunaldia edo bisita pertsonalizatua eskola orduetan.</span><span class="c">Dos formas de conocernos: la jornada de puertas abiertas o una visita personalizada en horario lectivo.</span></p>
     <ul class="ticks" data-r>
       <li><span class="e">Haurrekin etor zaitezke</span><span class="c">Puedes venir con los niños</span></li>
-      <li><span class="e">Berehalako baieztapena WhatsApp-ez</span><span class="c">Confirmación al momento por WhatsApp</span></li>
-      <li><span class="e">Gogorarazpena bisitaren aurreko egunean</span><span class="c">Recordatorio el día antes de la visita</span></li>
     </ul>
   </div>
 
-  <div class="bk" data-r id="bk" aria-live="polite">
-    <div class="steps"><i class="on"></i><i></i><i></i></div>
-
-    <div class="pane" data-step="1">
-      <h3><span class="e">Nola ezagutu nahi gaituzu?</span><span class="c">¿Cómo quieres conocernos?</span></h3>
-      <p class="sub"><span class="e">Aukeratu zuretzat hobea dena.</span><span class="c">Elige lo que mejor te venga.</span></p>
-      <div class="opts">
-        <button class="opt" data-type="od" aria-pressed="false"><em><span class="e">Gomendatua</span><span class="c">Recomendado</span></em><b><span class="e">Ate irekiak</span><span class="c">Puertas abiertas</span></b><span class="e" data-od-eu2>Urtarrilak 23, larunbata · ordu erdiko txandak</span><span class="c" data-od-es2>Sábado 23 de enero · turnos de media hora</span></button>
-        <button class="opt" data-type="pv" aria-pressed="false"><em style="background:var(--sand);color:var(--navy)"><span class="e">Lasaiago</span><span class="c">Más tranquila</span></em><b><span class="e">Bisita pertsonala</span><span class="c">Visita personal</span></b><span class="e">Astegunetan, zuk aukeratzen duzun egunean</span><span class="c">Entre semana, el día que tú elijas</span></button>
-      </div>
+  <div class="bkc" id="info" data-r>
+    <h3><span class="e">Nola ezagutu nahi gaituzu?</span><span class="c">¿Cómo quieres conocernos?</span></h3>
+    <div class="opts">
+      <div class="opt"><em><span class="e">Gomendatua</span><span class="c">Recomendado</span></em><b><span class="e">Ate irekiak</span><span class="c">Puertas abiertas</span></b><span class="e" data-od-eu2>Urtarrilak 23, larunbata · 9:30–13:30</span><span class="c" data-od-es2>Sábado 23 de enero · 9:30–13:30</span></div>
+      <div class="opt"><em style="background:var(--sand);color:var(--navy)"><span class="e">Lasaiago</span><span class="c">Más tranquila</span></em><b><span class="e">Bisita pertsonalizatua</span><span class="c">Visita personalizada</span></b><span class="e">Eskola orduetan, ikastetxea martxan ezagutzeko.</span><span class="c">En horario lectivo, para conocer el colegio en marcha.</span></div>
     </div>
-
-    <div class="pane" data-step="2" hidden>
-      <div class="sum" id="sum2"></div>
-      <h3><span class="e">Aukeratu eguna eta ordua</span><span class="c">Elige día y hora</span></h3>
-      <p class="sub" id="sub2"></p>
-      <div class="cal" id="cal"></div>
-      <div class="slots" id="slots"></div>
-    </div>
-
-    <div class="pane" data-step="3" hidden>
-      <div class="sum" id="sum3"></div>
-      <h3><span class="e">Zure datuak</span><span class="c">Tus datos</span></h3>
-      <p class="sub"><span class="e">Bisita baieztatzeko bakarrik erabiliko ditugu.</span><span class="c">Solo los usaremos para confirmar la visita.</span></p>
-      <form class="f" id="form" novalidate>
-        <label><span class="e">Izen-abizenak</span><span class="c">Nombre y apellidos</span><input name="n" required autocomplete="name"></label>
-        <label><span class="e">Telefonoa (WhatsApp)</span><span class="c">Teléfono (WhatsApp)</span><input name="t" required type="tel" autocomplete="tel" inputmode="tel"></label>
-        <label><span class="e">Posta elektronikoa</span><span class="c">Correo electrónico</span><input name="m" type="email" autocomplete="email"></label>
-        <label><span class="e">Haurraren jaiotze-urtea</span><span class="c">Año de nacimiento del niño/a</span><select name="y" required><option value="">—</option><option>2025</option><option>2024</option><option>2023</option><option>2022</option><option value="+">2021 –</option></select></label>
-        <label class="w"><span class="e">Pertsona kopurua</span><span class="c">Número de personas</span><select name="p"><option>1</option><option selected>2</option><option>3</option><option>4+</option></select></label>
-        <label class="ok"><input type="checkbox" name="ok" required><span><span class="e">Pribatutasun-politika irakurri eta onartzen dut.</span><span class="c">He leído y acepto la política de privacidad.</span></span></label>
-      </form>
-    </div>
-
-    <div class="pane" data-step="4" hidden>
-      <div class="done">
-        <div class="ic"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#141C3A" stroke-width="2.6" stroke-linecap="round"><path d="M5 12l5 5 9-10"/></svg></div>
-        <h3><span class="e">Ikusi arte!</span><span class="c">¡Nos vemos!</span></h3>
-        <p class="sub" id="doneTxt"></p>
-        <div class="wa"><div class="wa__h"><i><img src="img/logo-ls-w.png" alt=""></i>La Salle Zarautz · WhatsApp</div><div class="wa__m" id="waTxt"></div></div>
-        <div class="row"><button class="btn" id="ics"><span class="e">Gehitu egutegira</span><span class="c">Añadir al calendario</span></button><button class="btn btn--ghost" id="again"><span class="e">Beste bisita bat</span><span class="c">Otra visita</span></button></div>
-      </div>
-    </div>
-
-    <div class="bk__nav" id="bknav" hidden>
-      <button class="back" id="back">← <span class="e">Atzera</span><span class="c">Atrás</span></button>
-      <button class="btn btn--gold" id="next" disabled><span class="e">Jarraitu</span><span class="c">Continuar</span><svg><use href="#ar"/></svg></button>
-    </div>
+    <button class="btn btn--gold reqc__b" type="button" data-open-req><span class="e">Bisita erreserbatu</span><span class="c">Reservar visita</span><svg><use href="#ar"/></svg></button>
   </div>
+<dialog class="req" id="req" aria-labelledby="reqT">
+  <button class="req__x" type="button" data-close-req aria-label="Itxi">×</button>
+  <div class="req__in" id="reqForm">
+    <p class="k"><svg><use href="#st"/></svg><span class="e">Etorri gu ezagutzera</span><span class="c">Ven a conocernos</span></p>
+    <h3 id="reqT"><span class="e">Informazioa eskatu</span><span class="c">Pedir información</span></h3>
+    <form class="f" novalidate>
+      <label class="w"><span class="e">Izena *</span><span class="c">Nombre *</span><input name="n" required autocomplete="name"></label>
+      <label class="w"><span class="e">Mail edota Tlf. *</span><span class="c">Mail y/o teléfono *</span><input name="c" required autocomplete="email"></label>
+      <label class="w"><span class="e">Zertara etorri nahi duzu? *</span><span class="c">¿A qué quieres venir? *</span><select name="v" required><option value="" class="e">Hautatu aukera bat</option><option value="od" data-eu="Ate irekiak · Urtarrilak 23, larunbata (9:30–13:30)" data-es="Puertas abiertas · Sábado 23 de enero (9:30–13:30)">Ate irekiak · Urtarrilak 23, larunbata (9:30–13:30)</option><option value="pv" data-eu="Bisita pertsonalizatua (eskola orduetan)" data-es="Visita personalizada (en horario lectivo)">Bisita pertsonalizatua (eskola orduetan)</option></select></label>
+      <fieldset class="stg w"><legend><span class="e">Zein etapa interesatzen zaizu?</span><span class="c">¿Qué etapa te interesa?</span></legend>
+        <label><input type="checkbox" name="st"><span><span class="e">2 urteko gelak</span><span class="c">Aula de 2 años</span></span></label>
+        <label><input type="checkbox" name="st"><span><span class="e">Haur Hezkuntza</span><span class="c">Infantil</span></span></label>
+        <label><input type="checkbox" name="st"><span><span class="e">Lehen Hezkuntza</span><span class="c">Primaria</span></span></label>
+        <label><input type="checkbox" name="st"><span>DBH</span></label>
+      </fieldset>
+      <label class="ok"><input type="checkbox" name="ok" required><span><span class="e">Pribatutasun politika irakurri eta onartzen dut. *</span><span class="c">He leído y acepto la política de privacidad. *</span></span></label>
+      <button class="btn btn--gold w" type="submit" disabled><span class="e">Informazioa eskatu</span><span class="c">Pedir información</span><svg><use href="#ar"/></svg></button>
+    </form>
+    <p class="req__ft"><span class="e">Idazkaritza: astelehenetik ostiralera, 9:00–17:00</span><span class="c">Secretaría: de lunes a viernes, 9:00–17:00</span> · <a href="tel:+34943130060">943 130 060</a></p>
+  </div>
+  <div class="req__ok" id="reqOk" hidden>
+    <div class="ic"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#141C3A" stroke-width="2.6" stroke-linecap="round"><path d="M5 12l5 5 9-10"/></svg></div>
+    <h3><span class="e">Ikusi arte!</span><span class="c">¡Nos vemos!</span></h3>
+  </div>
+</dialog>
 </div></section>
 </main>
 
+
+<div class="lb" id="lb" hidden>
+  <button class="lb__x" type="button" aria-label="×">×</button>
+  <button class="lb__p" type="button" aria-label="‹">‹</button>
+  <img class="lb__img" id="lbImg" alt="">
+  <button class="lb__n" type="button" aria-label="›">›</button>
+  <span class="lb__c" id="lbC"></span>
+</div>
+
 <footer class="ft"><div class="wrap">
   <div class="ft__g">
-    <div><img src="img/logo-ls-w.png" alt="La Salle Zarautz" width="103" height="46"><p><span class="e">Izen bat baino gehiago. Haur bakoitza izenez ezagutzen duen ikastetxea, Zarautzen, natura betean.</span><span class="c">Más que un nombre. Un colegio que conoce a cada niño por su nombre, en Zarautz, en plena naturaleza.</span></p></div>
-    <div><h4><span class="e">Non gaude</span><span class="c">Dónde estamos</span></h4><p>La Salle kalea, 2<br>20800 Zarautz, Gipuzkoa</p></div>
+    <div><p class="ft__wm"><svg width="22" height="22" style="color:var(--gold)"><use href="#st"/></svg> Lasai egon</p><p><span class="e">Izen bat baino gehiago. Haur bakoitza izenez ezagutzen duen ikastetxea, Zarautzen, natura betean.</span><span class="c">Más que un nombre. Un colegio que conoce a cada niño por su nombre, en Zarautz, en plena naturaleza.</span></p></div>
+    <div><h4><span class="e">Non gaude</span><span class="c">Dónde estamos</span></h4><p>20800 Zarautz, Gipuzkoa</p></div>
     <div><h4><span class="e">Hitz egin gurekin</span><span class="c">Habla con nosotros</span></h4><p><a href="tel:+34943130060">943 130 060</a><br><span class="e">Idazkaritza: astelehenetik ostiralera, 9:00–17:00</span><span class="c">Secretaría: de lunes a viernes, 9:00–17:00</span></p></div>
   </div>
-  <div class="ft__b"><span>Propuesta de diseño elaborada por Upscall · No es una web oficial de La Salle Zarautz</span><span>lasaiegon.com</span></div>
+  <div class="ft__b"><span>Propuesta de diseño elaborada por Upscall</span><span>lasaiegon.com</span></div>
 </div></footer>
 
-<div class="stick" id="stick"><p><span class="e">Ate irekiak · </span><span class="c">Puertas abiertas · </span><b data-od-short>23/01</b></p><a class="btn btn--gold" href="#bisita"><span class="e">Erreserbatu</span><span class="c">Reservar</span></a></div>
+<div class="stick" id="stick"><p><span class="e">Ate irekiak · </span><span class="c">Puertas abiertas · </span><b data-od-short>23/01</b></p><a class="btn btn--gold" href="#info"><span class="e">Erreserbatu</span><span class="c">Reservar</span></a></div>
 
 <script>
 (()=>{
 /* ===== CONFIG: fecha de puertas abiertas (pendiente de confirmar por el colegio) ===== */
 const OD = new Date(2027,0,23);            // sábado 23 de enero de 2027
-const OD_SLOTS = ['10:00','10:30','11:00','11:30','12:00','12:30'];
+const OD_SLOTS = ['9:30','10:00','10:30','11:00','11:30','12:00','12:30','13:00'];
 const PV_SLOTS = ['9:30','12:00','15:30','16:30'];
 const PV_FROM = new Date(2027,0,7), PV_TO = new Date(2027,1,5);
-const FULL = {'10:30':1,'12:00':1};          // ejemplo: turnos ya completos
+const FULL = {'11:00':1};          // ejemplo: turnos ya completos
 
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const html=document.documentElement;
@@ -586,8 +681,9 @@ $$('[data-lang]').forEach(b=>b.onclick=()=>setLang(b.dataset.lang));
 /* fecha de puertas abiertas en los textos */
 const odTxt=()=>{$$('[data-od-eu]').forEach(e=>e.textContent=`${MEU[OD.getMonth()].replace(/a$/,'ak')[0].toUpperCase()+MEU[OD.getMonth()].replace(/a$/,'ak').slice(1)} ${OD.getDate()}, ${DEU[OD.getDay()]}`);
 $$('[data-od-es]').forEach(e=>{const s=`${DES[OD.getDay()]}, ${OD.getDate()} de ${MES[OD.getMonth()]}`;e.textContent=s[0].toUpperCase()+s.slice(1)});
-$$('[data-od-eu2]').forEach(e=>e.textContent=`${MEU[OD.getMonth()].replace(/a$/,'ak')[0].toUpperCase()+MEU[OD.getMonth()].replace(/a$/,'ak').slice(1)} ${OD.getDate()}, ${DEU[OD.getDay()]} · ordu erdiko txandak`);
-$$('[data-od-es2]').forEach(e=>{const s=`${DES[OD.getDay()]} ${OD.getDate()} de ${MES[OD.getMonth()]} · turnos de media hora`;e.textContent=s[0].toUpperCase()+s.slice(1)});
+$$('[data-od-eu2]').forEach(e=>e.textContent=`${MEU[OD.getMonth()].replace(/a$/,'ak')[0].toUpperCase()+MEU[OD.getMonth()].replace(/a$/,'ak').slice(1)} ${OD.getDate()}, ${DEU[OD.getDay()]} · 9:30–13:30`);
+$$('[data-od-es2]').forEach(e=>{const s=`${DES[OD.getDay()]} ${OD.getDate()} de ${MES[OD.getMonth()]} · 9:30–13:30`;e.textContent=s[0].toUpperCase()+s.slice(1)});
+$$('[data-od-short2]').forEach(e=>e.textContent=`${OD.getDate()}/${String(OD.getMonth()+1).padStart(2,'0')}`);
 $$('[data-od-short]').forEach(e=>e.textContent=`${String(OD.getDate()).padStart(2,'0')}/${String(OD.getMonth()+1).padStart(2,'0')}`)};
 odTxt();
 
@@ -602,47 +698,28 @@ addEventListener('scroll',onS,{passive:true});onS();
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
 $$('[data-r]').forEach((el,i)=>{const p=el.parentElement;const sib=[...p.children].filter(c=>c.hasAttribute('data-r'));el.style.transitionDelay=Math.min(sib.indexOf(el),5)*70+'ms';io.observe(el)});
 
-/* ===== Reserva ===== */
-const S={step:1,type:null,date:null,time:null,view:new Date(2027,0,1)};
-const panes=$$('.pane'),bars=$$('.steps i'),next=$('#next'),bknav=$('#bknav');
-const go=n=>{S.step=n;panes.forEach(p=>p.hidden=+p.dataset.step!==n);bars.forEach((b,i)=>b.classList.toggle('on',i<Math.min(n,3)));bknav.hidden=n===1||n===4;render();if(n>1&&n<4&&innerWidth<900)$('#bk').scrollIntoView({behavior:'smooth',block:'start'})};
-$$('.opt').forEach(b=>b.onclick=()=>{S.type=b.dataset.type;S.date=S.type==='od'?OD:null;S.time=null;S.view=new Date(2027,0,1);$$('.opt').forEach(o=>o.setAttribute('aria-pressed',o===b));setTimeout(()=>go(2),180)});
-$('#back').onclick=()=>go(S.step-1);
-next.onclick=()=>{if(S.step===2)go(3);else if(S.step===3){const f=$('#form');if(!f.checkValidity()){f.reportValidity();return}go(4)}};
-$('#form').addEventListener('input',()=>render());
-$('#again').onclick=()=>{$('#form').reset();S.type=null;$$('.opt').forEach(o=>o.setAttribute('aria-pressed',false));go(1)};
+/* ===== Reserva: formulario único ===== */
+function render(){const v=document.querySelector('#req select[name=v]');if(!v)return;const es=html.classList.contains('es');v.options[0].textContent=es?'Elige una opción':'Hautatu aukera bat';[...v.options].slice(1).forEach(o=>o.textContent=es?o.dataset.es:o.dataset.eu)}
 
-const sumTxt=()=>`<b>${S.type==='od'?T('Ate irekiak','Puertas abiertas'):T('Bisita pertsonala','Visita personal')}</b>${S.date?' · '+fmt(S.date):''}${S.time?' · '+S.time:''}`;
-function render(){
-  if(S.step===2){
-    $('#sum2').innerHTML=sumTxt();
-    $('#sub2').textContent=S.type==='od'?T('Txanda bakoitzean familia gutxi, lasai ibiltzeko.','Pocas familias por turno, para visitar con calma.'):T('Astegunetan, urtarrilaren 7tik otsailaren 5era.','Entre semana, del 7 de enero al 5 de febrero.');
-    const c=$('#cal'),v=S.view,y=v.getFullYear(),m=v.getMonth();
-    const first=(new Date(y,m,1).getDay()+6)%7,days=new Date(y,m+1,0).getDate();
-    const dn=html.classList.contains('es')?['L','M','X','J','V','S','D']:['Al','Ar','Az','Og','Or','La','Ig'];
-    let h=`<div class="cal__h"><button aria-label="<" ${m===0?'disabled style="opacity:.3"':''} data-m="-1">‹</button><span>${T(MEU[m][0].toUpperCase()+MEU[m].slice(1),MES[m][0].toUpperCase()+MES[m].slice(1))} ${y}</span><button aria-label=">" ${m===1?'disabled style="opacity:.3"':''} data-m="1">›</button></div><div class="cal__g">`+dn.map(d=>`<span>${d}</span>`).join('')+'<i></i>'.repeat(first).replace(/<i><\/i>/g,'<span></span>');
-    for(let d=1;d<=days;d++){const dt=new Date(y,m,d),wd=dt.getDay();let ok=false,od=+dt===+OD;
-      if(S.type==='od')ok=od;else ok=dt>=PV_FROM&&dt<=PV_TO&&wd>0&&wd<6;
-      const sel=S.date&&+S.date===+dt;
-      h+=`<button ${ok?'':'disabled'} class="${od?'od':''}" aria-pressed="${sel}" data-d="${d}">${d}</button>`}
-    c.innerHTML=h+'</div>';
-    c.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{S.view=new Date(y,m+ +b.dataset.m,1);render()});
-    c.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>{S.date=new Date(y,m,+b.dataset.d);S.time=null;render()});
-    const sl=$('#slots');
-    sl.innerHTML=S.date?(S.type==='od'?OD_SLOTS:PV_SLOTS).map(t=>{const full=S.type==='od'&&FULL[t];return `<button ${full?'disabled title="'+T('Beteta','Completo')+'"':''} aria-pressed="${S.time===t}" data-t="${t}">${t}</button>`}).join(''):'';
-    sl.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{S.time=b.dataset.t;render()});
-    next.disabled=!(S.date&&S.time);
-  }
-  if(S.step===3){$('#sum3').innerHTML=sumTxt();const f=$('#form');next.disabled=!(f.n.value.trim()&&f.t.value.trim().length>=9&&f.y.value&&f.ok.checked)}
-  if(S.step===4){const f=$('#form'),n=f.n.value.trim().split(' ')[0]||'';
-    $('#doneTxt').innerHTML=T(`Zure bisita erreserbatuta dago: <b>${fmt(S.date)}, ${S.time}</b>. Baieztapena bidali dizugu WhatsApp-ez.`,`Tu visita está reservada: <b>${fmt(S.date)}, ${S.time}</b>. Te hemos enviado la confirmación por WhatsApp.`);
-    $('#waTxt').innerHTML=T(`Kaixo ${n}! 👋 Zure bisita baieztatuta dago: <b>${fmt(S.date)}, ${S.time}</b>. Sarreran itxarongo zaitugu; aparkalekua ikastetxe barruan dago. Galderarik baduzu, idatzi hemen. Lasai egon! ⭐<small>${new Date().getHours()}:${String(new Date().getMinutes()).padStart(2,'0')} ✓✓</small>`,`¡Hola ${n}! 👋 Tu visita está confirmada: <b>${fmt(S.date)}, ${S.time}</b>. Te esperamos en la entrada; el parking está dentro del colegio. Si tienes cualquier duda, escribe aquí. ¡Lasai egon! ⭐<small>${new Date().getHours()}:${String(new Date().getMinutes()).padStart(2,'0')} ✓✓</small>`)}
-}
-$('#ics').onclick=()=>{const [h,mi]=S.time.split(':').map(Number),d=S.date,p=x=>String(x).padStart(2,'0');
-  const st=`${d.getFullYear()}${p(d.getMonth()+1)}${p(d.getDate())}T${p(h)}${p(mi)}00`,en=`${d.getFullYear()}${p(d.getMonth()+1)}${p(d.getDate())}T${p(h+1)}${p(mi)}00`;
-  const ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//lasaiegon//EU','BEGIN:VEVENT',`DTSTART;TZID=Europe/Madrid:${st}`,`DTEND;TZID=Europe/Madrid:${en}`,`SUMMARY:${T('Bisita · La Salle Zarautz','Visita · La Salle Zarautz')}`,'LOCATION:La Salle kalea 2\\, 20800 Zarautz','END:VEVENT','END:VCALENDAR'].join('\r\n');
-  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([ics],{type:'text/calendar'}));a.download='bisita-la-salle-zarautz.ics';a.click()};
+/* formulario de información (modal) */
+const req=$('#req'),rf=req.querySelector('form');
+const rchk=()=>{rf.querySelector('[type=submit]').disabled=!(rf.n.value.trim()&&rf.c.value.trim().length>=6&&rf.querySelector('[name=st]:checked')&&rf.ok.checked&&rf.v.value)};
+rf.addEventListener('input',rchk);rf.addEventListener('change',rchk);
+$$('[data-open-req]').forEach(b=>b.onclick=()=>{rf.reset();rchk();$('#reqForm').hidden=false;$('#reqOk').hidden=true;req.showModal()});
+$$('[data-close-req]').forEach(b=>b.onclick=()=>req.close());
+req.addEventListener('click',e=>{if(e.target===req)req.close()});
+rf.onsubmit=e=>{e.preventDefault();if(!rf.checkValidity()){rf.reportValidity();return}$('#reqForm').hidden=true;$('#reqOk').hidden=false};
 
+/* galería + visor */
+const gi=$$('.gal__i'),lb=$('#lb'),lbI=$('#lbImg'),lbC=$('#lbC');let gx=0;
+const gshow=i=>{gx=(i+gi.length)%gi.length;lbI.src=gi[gx].dataset.full;lbC.textContent=(gx+1)+' / '+gi.length;
+  [gx+1,gx-1].forEach(k=>{const p=new Image();p.src=gi[(k+gi.length)%gi.length].dataset.full})};
+gi.forEach(b=>b.onclick=()=>{gshow(+b.dataset.i);lb.hidden=false;document.body.style.overflow='hidden'});
+const gclose=()=>{lb.hidden=true;document.body.style.overflow=''};
+lb.querySelector('.lb__x').onclick=gclose;lb.querySelector('.lb__p').onclick=()=>gshow(gx-1);lb.querySelector('.lb__n').onclick=()=>gshow(gx+1);
+lb.addEventListener('click',e=>{if(e.target===lb)gclose()});
+addEventListener('keydown',e=>{if(lb.hidden)return;if(e.key==='Escape')gclose();if(e.key==='ArrowRight')gshow(gx+1);if(e.key==='ArrowLeft')gshow(gx-1)});
+let tx=0;lb.addEventListener('touchstart',e=>tx=e.touches[0].clientX,{passive:true});lb.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)gshow(gx+(d<0?1:-1))});
 let saved='eu';try{saved=localStorage.getItem('lang')||'eu'}catch(e){}
 setLang(saved==='es'?'es':'eu');
 })();
@@ -655,6 +732,8 @@ setLang(saved==='es'?'es':'eu');
   const v=document.getElementById('cineV');
   if(v){v.src=innerWidth<760?v.dataset.srcS:v.dataset.src;v.play().catch(()=>{});
     new IntersectionObserver(e=>{e[0].isIntersecting?v.play().catch(()=>{}):v.pause()}).observe(v)}
+  const fv=document.getElementById('filmV'),fp=document.getElementById('filmP');
+  if(fv&&fp)fp.onclick=()=>{if(!fv.src)fv.src=innerWidth<760?fv.dataset.srcS:fv.dataset.src;fv.controls=true;fv.parentElement.classList.add('on');if(v)v.pause();fv.play().catch(()=>{})};
   requestAnimationFrame(()=>setTimeout(()=>document.documentElement.classList.add('ready'),80));
   const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
   /* contadores */
@@ -668,13 +747,12 @@ setLang(saved==='es'?'es':'eu');
   if(!window.gsap||reduce){document.querySelectorAll('.mani__lines p').forEach(p=>p.classList.add('on'));return}
   gsap.registerPlugin(ScrollTrigger);
   if(window.Lenis){const l=new Lenis({lerp:.09});l.on('scroll',ScrollTrigger.update);gsap.ticker.add(t=>l.raf(t*1000));gsap.ticker.lagSmoothing(0);
-    document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',ev=>{const t=document.querySelector(a.getAttribute('href'));if(t){ev.preventDefault();l.scrollTo(t,{offset:a.getAttribute('href')==='#bisita'?-20:-70})}}))}
+    document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',ev=>{const t=document.querySelector(a.getAttribute('href'));if(t){ev.preventDefault();l.scrollTo(t,{offset:['#bisita','#info'].includes(a.getAttribute('href'))?-100:-70})}}))}
   gsap.to('.cine__v',{scale:1.2,yPercent:8,ease:'none',scrollTrigger:{trigger:'.cine',start:'top top',end:'bottom top',scrub:true}});
   gsap.to('.cine__in',{yPercent:-18,opacity:0,ease:'none',scrollTrigger:{trigger:'.cine',start:'top top',end:'70% top',scrub:true}});
   gsap.fromTo('.mani__word',{xPercent:-42},{xPercent:-58,ease:'none',scrollTrigger:{trigger:'.mani',start:'top bottom',end:'bottom top',scrub:true}});
   document.querySelectorAll('.fl').forEach(f=>gsap.fromTo(f,{y:-(+f.dataset.sp)*6},{y:(+f.dataset.sp)*6,rotate:(+f.dataset.sp)/6,ease:'none',scrollTrigger:{trigger:'.mani',start:'top bottom',end:'bottom top',scrub:true}}));
-  const tl=gsap.timeline({scrollTrigger:{trigger:'.xp',start:'top top',end:'bottom bottom',scrub:true}});
-  tl.fromTo('.xp__m',{clipPath:'inset(14% 9% 14% 9% round 32px)'},{clipPath:'inset(0% 0% 0% 0% round 0px)',ease:'none'},0).fromTo('.xp__m img',{scale:1.18},{scale:1,ease:'none'},0).fromTo('.xp__t',{y:60,opacity:.0},{y:0,opacity:1,ease:'none',duration:.6},.25);
+
 })();
 </script>
 
