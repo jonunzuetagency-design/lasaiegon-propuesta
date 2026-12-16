@@ -413,15 +413,21 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 .book{padding:64px 0}
 }
 
-.car__nav{display:none;justify-content:flex-end;gap:10px;margin-top:16px}
+.car__nav{display:none;position:absolute;left:6px;right:6px;height:0;justify-content:space-between;pointer-events:none;z-index:5}.car__nav .car__b{pointer-events:auto;transform:translateY(-50%)}
 .car__b{width:48px;height:48px;border-radius:50%;background:var(--navy);color:#fff;font-size:28px;line-height:1;display:grid;place-items:center;box-shadow:0 10px 24px -10px rgba(20,28,58,.6);transition:opacity .3s,transform .3s var(--ease)}
-.car__b:active{transform:scale(.92)}
-.car__b:disabled{opacity:.25}
+.car__b:active{transform:translateY(-50%) scale(.92)}
+.car__b:disabled{opacity:0;pointer-events:none}
 @media(max-width:980px){.car__nav--tl{display:flex}
 .tl:before{display:none}
 .tl__i:before{content:"";position:absolute;left:0;right:-18px;top:27px;height:2px;background:repeating-linear-gradient(90deg,var(--gold) 0 8px,transparent 8px 16px)}
 .tl__i:last-child:before{right:50%}}
 @media(max-width:760px){.car__nav--learn{display:flex}.learn__g .card.stat{display:none}}
+
+.vv{position:fixed;inset:0;z-index:110;background:#05081a;display:flex;align-items:center;justify-content:center;animation:fade .3s}
+.vv[hidden]{display:none}
+.vv video{width:100%;height:100%;object-fit:contain;background:#05081a}
+.vv__x{position:absolute;top:14px;right:14px;width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.14);color:#fff;font-size:32px;line-height:1;display:grid;place-items:center}
+@media(max-width:760px){.lb__img{max-width:100vw;max-height:84vh;border-radius:10px}}
 </style>
 </head>
 <body>
@@ -671,6 +677,7 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 </main>
 
 
+<div class="vv" id="vv" hidden><video id="vvV" playsinline controls preload="none" poster="img/film-v.jpg?v=2" data-src="video/film-v.mp4?v=2"></video><button type="button" class="vv__x" aria-label="Itxi">×</button></div>
 <div class="lb" id="lb" hidden>
   <button class="lb__x" type="button" aria-label="×">×</button>
   <button class="lb__p" type="button" aria-label="‹">‹</button>
@@ -745,10 +752,10 @@ req.addEventListener('click',e=>{if(e.target===req)req.close()});
 rf.onsubmit=e=>{e.preventDefault();if(!rf.checkValidity()){rf.reportValidity();return}$('#reqForm').hidden=true;$('#reqOk').hidden=false};
 
 /* galería + visor */
-const gi=$$('.gal__i'),lb=$('#lb'),lbI=$('#lbImg'),lbC=$('#lbC');let gx=0;
+const gall=$$('.gal__i'),mob=innerWidth<760,gi=mob?[...gall.filter(b=>b.dataset.full.includes('bertikal')),...gall.filter(b=>!b.dataset.full.includes('bertikal'))]:gall,lb=$('#lb'),lbI=$('#lbImg'),lbC=$('#lbC');let gx=0;
 const gshow=i=>{gx=(i+gi.length)%gi.length;lbI.src=gi[gx].dataset.full;lbC.textContent=(gx+1)+' / '+gi.length;
   [gx+1,gx-1].forEach(k=>{const p=new Image();p.src=gi[(k+gi.length)%gi.length].dataset.full})};
-gi.forEach(b=>b.onclick=()=>{gshow(+b.dataset.i);lb.hidden=false;document.body.style.overflow='hidden'});
+gall.forEach((b,k)=>b.onclick=()=>{gshow(mob?Math.min(k,5):+b.dataset.i);lb.hidden=false;document.body.style.overflow='hidden'});
 const gclose=()=>{lb.hidden=true;document.body.style.overflow=''};
 lb.querySelector('.lb__x').onclick=gclose;lb.querySelector('.lb__p').onclick=()=>gshow(gx-1);lb.querySelector('.lb__n').onclick=()=>gshow(gx+1);
 lb.addEventListener('click',e=>{if(e.target===lb)gclose()});
@@ -759,9 +766,9 @@ if(innerWidth<760)$$('.faq details[open]').forEach(d=>d.open=false);
 /* flechas de carruseles */
 $$('.car__nav').forEach(n=>{const box=n.parentElement.querySelector('.'+n.dataset.for);if(!box)return;
   const [p,nx]=n.querySelectorAll('.car__b');
-  const upd=()=>{p.disabled=box.scrollLeft<8;nx.disabled=box.scrollLeft+box.clientWidth>=box.scrollWidth-8};
+  n.parentElement.style.position='relative';const upd=()=>{p.disabled=box.scrollLeft<8;nx.disabled=box.scrollLeft+box.clientWidth>=box.scrollWidth-8;const im=box.querySelector('img'),pr=n.parentElement.getBoundingClientRect();if(im){const r=im.getBoundingClientRect();n.style.top=(r.top-pr.top+r.height/2)+'px'}};
   n.querySelectorAll('.car__b').forEach(b=>b.onclick=()=>{const it=[...box.children].find(c=>c.offsetParent!==null);const w=it?it.getBoundingClientRect().width+16:box.clientWidth*.8;box.scrollBy({left:+b.dataset.dir*w,behavior:'smooth'})});
-  box.addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd()});
+  box.addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);addEventListener('load',upd);upd()});
 let saved='eu';try{saved=localStorage.getItem('lang')||'eu'}catch(e){}
 setLang(saved==='es'?'es':'eu');
 })();
@@ -775,7 +782,7 @@ setLang(saved==='es'?'es':'eu');
   if(v){if(innerWidth<760)v.poster=v.dataset.posterS;v.src=innerWidth<760?v.dataset.srcS:v.dataset.src;v.play().catch(()=>{});
     new IntersectionObserver(e=>{e[0].isIntersecting?v.play().catch(()=>{}):v.pause()}).observe(v)}
   const fv=document.getElementById('filmV'),fp=document.getElementById('filmP');
-  if(fv&&fp)fp.onclick=()=>{if(!fv.src)fv.src=innerWidth<760?fv.dataset.srcS:fv.dataset.src;fv.controls=true;fv.parentElement.classList.add('on');if(v)v.pause();fv.play().catch(()=>{})};
+  const vv=document.getElementById('vv'),vvV=document.getElementById('vvV');if(vv){const vc=()=>{vvV.pause();vv.hidden=true;document.body.style.overflow=''};vv.querySelector('.vv__x').onclick=vc;addEventListener('keydown',e=>{if(e.key==='Escape'&&!vv.hidden)vc()})}if(fv&&fp)fp.onclick=()=>{if(vv&&innerWidth<760){if(!vvV.src)vvV.src=vvV.dataset.src;vv.hidden=false;document.body.style.overflow='hidden';if(v)v.pause();vvV.currentTime=0;vvV.play().catch(()=>{});return}if(!fv.src)fv.src=innerWidth<760?fv.dataset.srcS:fv.dataset.src;fv.controls=true;fv.parentElement.classList.add('on');if(v)v.pause();fv.play().catch(()=>{})};
   requestAnimationFrame(()=>setTimeout(()=>document.documentElement.classList.add('ready'),80));
   const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
   /* contadores */
