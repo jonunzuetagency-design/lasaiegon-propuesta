@@ -409,7 +409,7 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 .learn{padding:60px 0}.learn .lead{display:none}
 .learn__g{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:82%;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:26px;margin-right:calc(var(--g)*-1);padding-right:var(--g);padding-bottom:6px}
 .learn__g>*{grid-column:auto!important;scroll-snap-align:start}.learn__g::-webkit-scrollbar{display:none}
-.faq{padding:60px 0}.nat__big{display:none}.price .bar{display:none}.price{padding:24px}.ft__g>div:first-child p:not(.ft__wm){display:none}.ft{padding-top:44px}
+.faq{padding:60px 0}.cine__l{display:none}.film__v{aspect-ratio:9/16;max-height:78vh;margin:0 auto}.nat__big{display:none}.price .bar{display:none}.price{padding:24px}.ft__g>div:first-child p:not(.ft__wm){display:none}.ft{padding-top:44px}
 .book{padding:64px 0}
 }
 </style>
@@ -481,7 +481,7 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
     <h2 data-r><span class="e">Minutu eta erdi <em>ikastetxe osoa zeharkatzeko.</em></span><span class="c">Minuto y medio <em>para recorrer todo el colegio.</em></span></h2></div>
   </div>
   <div class="film__v" data-r>
-    <video id="filmV" preload="none" playsinline poster="img/herria.webp" data-src="video/dron.mp4?v=2" data-src-s="video/dron-s.mp4?v=2"></video>
+    <video id="filmV" preload="none" muted playsinline poster="img/herria.webp" data-src="video/dron.mp4?v=2" data-src-s="video/film-v.mp4?v=1" data-poster-s="img/film-v.jpg?v=1"></video>
     <button class="film__play" id="filmP" aria-label="Play"><i><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></i><span class="e">Ikusi bideoa</span><span class="c">Ver el vídeo</span></button>
   </div>
   <div class="gal" data-r>
@@ -749,7 +749,7 @@ setLang(saved==='es'?'es':'eu');
   const v=document.getElementById('cineV');
   if(v){if(innerWidth<760)v.poster=v.dataset.posterS;v.src=innerWidth<760?v.dataset.srcS:v.dataset.src;v.play().catch(()=>{});
     new IntersectionObserver(e=>{e[0].isIntersecting?v.play().catch(()=>{}):v.pause()}).observe(v)}
-  const fv=document.getElementById('filmV'),fp=document.getElementById('filmP');
+  const fv=document.getElementById('filmV'),fp=document.getElementById('filmP');if(fv&&innerWidth<760)fv.poster=fv.dataset.posterS;
   if(fv&&fp)fp.onclick=()=>{if(!fv.src)fv.src=innerWidth<760?fv.dataset.srcS:fv.dataset.src;fv.controls=true;fv.parentElement.classList.add('on');if(v)v.pause();fv.play().catch(()=>{})};
   requestAnimationFrame(()=>setTimeout(()=>document.documentElement.classList.add('ready'),80));
   const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
