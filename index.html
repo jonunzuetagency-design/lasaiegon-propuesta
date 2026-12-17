@@ -266,7 +266,7 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 .cine__in{position:relative;width:100%;padding-bottom:150px}
 .chip--d{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.25);color:#fff;backdrop-filter:blur(10px)}
 .cine__t{font-size:clamp(56px,10.5vw,168px);line-height:.92;letter-spacing:-.035em;margin:22px 0 22px;font-weight:400}
-.cine__t .ln{display:block;overflow:hidden;padding-bottom:.06em}
+.cine__t .ln{display:block;overflow:hidden;padding-bottom:.22em;margin-bottom:-.16em}
 .cine__t .ln>*{display:inline-block}
 .cine__t em{color:var(--gold2);font-style:italic}
 .cine__l{font-size:clamp(17px,1.6vw,21px);max-width:560px;color:rgba(255,255,255,.88)}
@@ -428,13 +428,14 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 .vv video{width:100%;height:100%;object-fit:contain;background:#05081a}
 .vv__x{position:absolute;top:14px;right:14px;width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.14);color:#fff;font-size:32px;line-height:1;display:grid;place-items:center}
 @media(max-width:760px){.lb__img{max-width:100vw;max-height:84vh;border-radius:10px}}
+.nav:not(.sc) .nav__logo{opacity:0;pointer-events:none}.nav__logo{transition:opacity .4s}
 </style>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="st" viewBox="0 0 100 100"><path d="M50 4l11.5 33.6H97L68.5 58.8 79 94 50 72.6 21 94l10.5-35.2L3 37.6h35.5z" fill="none" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/></symbol><symbol id="ar" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol></defs></svg>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="ar" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol></defs></svg>
 
 <header class="nav" id="nav"><div class="wrap nav__in">
-  <a class="nav__logo" href="#top" aria-label="Lasai egon"><span class="wm"><svg><use href="#st"/></svg>Lasai egon</span></a>
+  <a class="nav__logo" href="#top" aria-label="Lasai egon"><span class="wm">Lasai egon</span></a>
   <div class="nav__r">
     <div class="lang" role="group" aria-label="Hizkuntza / Idioma"><button data-lang="eu" aria-pressed="true">EUS</button><button data-lang="es" aria-pressed="false">CAS</button></div>
     <a class="btn btn--gold" href="#info"><span class="e">Bisita erreserbatu</span><span class="c">Reservar visita</span></a>
@@ -477,7 +478,7 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
     <figure class="fl fl5" data-sp="-8"><img src="img/dantza-s.webp?v=2" alt="" loading="lazy"></figure>
   </div>
   <div class="wrap mani__in">
-    <p class="k"><svg><use href="#st"/></svg><span class="e">Zergatik lasai</span><span class="c">Por qué tranquilo</span></p>
+    <p class="k"><span class="e">Zergatik lasai</span><span class="c">Por qué tranquilo</span></p>
     <div class="mani__lines">
       <p><b>Lasai,</b> <span class="e">etxean dago.</span><span class="c">está en casa.</span></p>
       <p><b>Lasai,</b> <span class="e">beti norbaitekin dago.</span><span class="c">siempre está acompañado.</span></p>
@@ -485,7 +486,6 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
       <p><b>Lasai,</b> <span class="e">ondo zainduta dago.</span><span class="c">está bien cuidado.</span></p>
       <p><b>Lasai,</b> <span class="e">zoriontsua da hemen.</span><span class="c">aquí es feliz.</span></p>
     </div>
-    <p class="mani__sig"><span class="e">Izen bat baino gehiago.</span><span class="c">Más que un nombre.</span> <svg width="22" height="22" style="color:var(--gold);vertical-align:-3px"><use href="#st"/></svg></p>
     <a class="btn btn--gold mani__cta" href="#info"><span class="e">Bisita erreserbatu</span><span class="c">Reservar visita</span><svg><use href="#ar"/></svg></a>
   </div>
 </section>
@@ -493,7 +493,7 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 <!-- FILM -->
 <section class="film" id="airetik"><div class="wrap">
   <div class="film__h">
-    <div><p class="k" data-r><svg><use href="#st"/></svg><span class="e">Kanpusa, airetik</span><span class="c">El campus, desde el aire</span></p>
+    <div><p class="k" data-r><span class="e">Kanpusa, airetik</span><span class="c">El campus, desde el aire</span></p>
     <h2 data-r><span class="e">Minutu eta erdi <em>ikastetxe osoa zeharkatzeko.</em></span><span class="c">Minuto y medio <em>para recorrer todo el colegio.</em></span></h2></div>
   </div>
   <div class="film__v" data-r>
@@ -525,7 +525,7 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 <!-- DAY -->
 <section class="day" id="eguna"><div class="wrap">
   <div class="day__h">
-    <div><p class="k" data-r><svg><use href="#st"/></svg><span class="e">Zure haurraren egun bat</span><span class="c">Un día de tu hijo o hija</span></p>
+    <div><p class="k" data-r><span class="e">Zure haurraren egun bat</span><span class="c">Un día de tu hijo o hija</span></p>
     <h2 data-r><span class="e">Ikasteko, jolasteko <em>eta lasai egoteko.</em></span><span class="c">Para aprender, jugar <em>y estar tranquilo.</em></span></h2></div>
     <p class="lead" data-r><span class="e">Espazio bakoitzak badu bere zergatia. Horrela bizi dute egun bat gure txikienek.</span><span class="c">Cada espacio tiene su porqué. Así viven un día nuestros más pequeños.</span></p>
   </div>
@@ -543,7 +543,7 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 <section class="nat" id="basoa">
   <div class="xp"><div class="xp__s">
     <div class="xp__m"><img src="img/naturgunea.webp?v=2" srcset="img/naturgunea-s.webp?v=2 1200w, img/naturgunea.webp?v=2 2400w" sizes="100vw" alt="Ikastetxeko naturgunea" loading="lazy">
-      <div class="xp__t"><p class="k"><svg><use href="#st"/></svg><span class="e">Gure kanpusa</span><span class="c">Nuestro campus</span></p><h2><span class="e">Basoa, <em>ikastetxe barruan.</em></span><span class="c">Un bosque, <em>dentro del colegio.</em></span></h2></div>
+      <div class="xp__t"><p class="k"><span class="e">Gure kanpusa</span><span class="c">Nuestro campus</span></p><h2><span class="e">Basoa, <em>ikastetxe barruan.</em></span><span class="c">Un bosque, <em>dentro del colegio.</em></span></h2></div>
     </div>
   </div></div>
   <div class="wrap">
@@ -572,7 +572,7 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 <!-- KITCHEN -->
 <section class="kit"><div class="wrap kit__g">
   <div>
-    <p class="k" data-r><svg><use href="#st"/></svg><span class="e">Jangela</span><span class="c">Comedor</span></p>
+    <p class="k" data-r><span class="e">Jangela</span><span class="c">Comedor</span></p>
     <h2 data-r><span class="e">Etxean bezala jaten da. <em>Hemen egina.</em></span><span class="c">Se come como en casa. <em>Hecho aquí.</em></span></h2>
     <p class="lead" data-r><span class="e">Gure sukaldean egunero prestatzen dugu bazkaria, produktu freskoekin. Catering-ik ez: Anak eta bere taldeak ezagutzen dituzte haurrak, eta haurrek haiek.</span><span class="c">Cocinamos la comida cada día en nuestra propia cocina, con producto fresco. Nada de catering: Ana y su equipo conocen a los niños, y los niños a ellas.</span></p>
     <ul class="ticks" data-r>
@@ -594,7 +594,7 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 
 <!-- LEARN -->
 <section class="learn"><div class="wrap">
-  <p class="k" data-r><svg><use href="#st"/></svg><span class="e">Ikasi eta hazi</span><span class="c">Aprender y crecer</span></p>
+  <p class="k" data-r><span class="e">Ikasi eta hazi</span><span class="c">Aprender y crecer</span></p>
   <h2 data-r><span class="e">Euskara oinarri, <em>mundura zabalik.</em></span><span class="c">El euskera como base, <em>abiertos al mundo.</em></span></h2>
   <p class="lead" data-r><span class="e">Gaur ikasi, bihar aurrera egin. Zarautzko familiek maila akademiko onenarekin lotzen gaituzte, eta hizkuntzek ateak irekitzen dituzte.</span><span class="c">Aprender hoy para avanzar mañana. Las familias de Zarautz nos asocian al mejor nivel académico, y los idiomas abren puertas.</span></p>
   <div class="learn__g">
@@ -610,7 +610,7 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 <!-- FAQ -->
 <section class="faq" id="galderak"><div class="wrap faq__g">
   <div>
-    <p class="k" data-r><svg><use href="#st"/></svg><span class="e">Argi hitz egin dezagun</span><span class="c">Hablemos claro</span></p>
+    <p class="k" data-r><span class="e">Argi hitz egin dezagun</span><span class="c">Hablemos claro</span></p>
     <h2 data-r><span class="e">Familiek <em>galdetzen digutena.</em></span><span class="c">Lo que nos <em>preguntan las familias.</em></span></h2>
     <div class="price" data-r>
       <small><span class="e">Hileko kuota, lehen seme-alaba</span><span class="c">Cuota mensual, primer hijo</span></small>
@@ -632,7 +632,7 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 <!-- BOOK -->
 <section class="book" id="bisita"><div class="wrap book__g">
   <div class="book__side">
-    <p class="k" data-r><svg><use href="#st"/></svg><span class="e">Etorri gu ezagutzera</span><span class="c">Ven a conocernos</span></p>
+    <p class="k" data-r><span class="e">Etorri gu ezagutzera</span><span class="c">Ven a conocernos</span></p>
     <h2 data-r><span class="e">Ikusi. Galdetu. <em>Ezagutu.</em></span><span class="c">Mira. Pregunta. <em>Conócenos.</em></span></h2>
     <p class="lead" data-r><span class="e">Elkar ezagutzeko bi modu: ate irekien jardunaldia edo bisita pertsonalizatua eskola orduetan.</span><span class="c">Dos formas de conocernos: la jornada de puertas abiertas o una visita personalizada en horario lectivo.</span></p>
     <ul class="ticks" data-r>
@@ -651,7 +651,7 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 <dialog class="req" id="req" aria-labelledby="reqT">
   <button class="req__x" type="button" data-close-req aria-label="Itxi">×</button>
   <div class="req__in" id="reqForm">
-    <p class="k"><svg><use href="#st"/></svg><span class="e">Etorri gu ezagutzera</span><span class="c">Ven a conocernos</span></p>
+    <p class="k"><span class="e">Etorri gu ezagutzera</span><span class="c">Ven a conocernos</span></p>
     <h3 id="reqT"><span class="e">Informazioa eskatu</span><span class="c">Pedir información</span></h3>
     <form class="f" novalidate>
       <label class="w"><span class="e">Izena *</span><span class="c">Nombre *</span><input name="n" required autocomplete="name"></label>
@@ -688,7 +688,7 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 
 <footer class="ft"><div class="wrap">
   <div class="ft__g">
-    <div><p class="ft__wm"><svg width="22" height="22" style="color:var(--gold)"><use href="#st"/></svg> Lasai egon</p><p><span class="e">Izen bat baino gehiago. Haur bakoitza izenez ezagutzen duen ikastetxea, Zarautzen, natura betean.</span><span class="c">Más que un nombre. Un colegio que conoce a cada niño por su nombre, en Zarautz, en plena naturaleza.</span></p></div>
+    <div><p class="ft__wm">Lasai egon</p><p><span class="e">Haur bakoitza izenez ezagutzen duen ikastetxea, Zarautzen, natura betean.</span><span class="c">Un colegio que conoce a cada niño por su nombre, en Zarautz, en plena naturaleza.</span></p></div>
     <div><h4><span class="e">Non gaude</span><span class="c">Dónde estamos</span></h4><p>20800 Zarautz, Gipuzkoa</p></div>
     <div><h4><span class="e">Hitz egin gurekin</span><span class="c">Habla con nosotros</span></h4><p><a href="tel:+34943130060">943 130 060</a><br><span class="e">Idazkaritza: astelehenetik ostiralera, 9:00–17:00</span><span class="c">Secretaría: de lunes a viernes, 9:00–17:00</span></p></div>
   </div>
